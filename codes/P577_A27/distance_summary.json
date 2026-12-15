@@ -1,0 +1,21 @@
+{
+  "n": 9232,
+  "k": 4622,
+  "P": 577,
+  "matrix_sha256": "7026c165e49d03b986fcf986feea30f6c0181008cb02692c3afe16b5a214cdb5",
+  "distance_lower_bound_X": 24,
+  "distance_lower_bound_Z": 24,
+  "distance_upper_bound_X": 24,
+  "distance_lower_bound": 24,
+  "distance_upper_bound": 24,
+  "exact_distance": 24,
+  "exclusions": {
+    "X": "w22_X/ledger/summary.json",
+    "Z": "w22_Z/ledger/summary.json"
+  },
+  "distance_upper_bound_Z": 24,
+  "witnesses": {
+    "X": "witness_X.json",
+    "Z": "witness_Z.json"
+  }
+}

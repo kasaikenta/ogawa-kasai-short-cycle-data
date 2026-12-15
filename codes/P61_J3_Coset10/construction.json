@@ -1,0 +1,74 @@
+{
+  "P": 61,
+  "L": 10,
+  "J": 3,
+  "mu": 9,
+  "subgroup": [
+    1,
+    9,
+    20,
+    34,
+    58
+  ],
+  "X_coefficients": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      5,
+      31
+    ]
+  ],
+  "Z_coefficients": [
+    [
+      11,
+      37
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      43,
+      59
+    ]
+  ],
+  "matrix_sha256": "2f62cb1fd0f63532e62bb4c3e4b551a342d94d1c1c0c4ae51df64a4578c61e55",
+  "all_admissible_Z_points": [
+    [
+      11,
+      37
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      43,
+      59
+    ]
+  ],
+  "all_admissible_X_points": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      5,
+      31
+    ]
+  ],
+  "punctured": false,
+  "root_engine_source": "references/cpm_distance.cpp",
+  "root_engine_source_sha256": "797036f2d30542627bc5351c7b13581c8daec092909e9f98e17e0b5fccd8adeb",
+  "root_engine_binary_sha256": "18f9dc3a7fd5e583f48374f12a28bbbd19fd40cf0d66862eae12a7cd86a335e6"
+}

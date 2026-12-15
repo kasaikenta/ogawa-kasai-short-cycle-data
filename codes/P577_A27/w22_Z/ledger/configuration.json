@@ -1,0 +1,31 @@
+{
+  "matrix_sha256": "7026c165e49d03b986fcf986feea30f6c0181008cb02692c3afe16b5a214cdb5",
+  "worker_sha256": "dd788cb84aa784e2e4b35892e1ff2ae7573ccdc18201ad8e4fcd65e822460008",
+  "through": 22,
+  "shard": 0,
+  "shards": 1,
+  "audited_cycle_classes": {
+    "3": {
+      "cyclic_orbits": 0,
+      "tasks": 0,
+      "cycle_list_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "task_list_sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "independently_enumerated": true
+    },
+    "4": {
+      "cyclic_orbits": 1424,
+      "tasks": 110,
+      "cycle_list_sha256": "fe3b9bb3db3ed021ce47ae1ffcc024083f1b97b22b4046db55057ac6447c482f",
+      "task_list_sha256": "fc9d5c1a665f1da847fb706bc30f91f540ce9a91719a2de1028093a74ce0c0df",
+      "independently_enumerated": true
+    },
+    "5": {
+      "cyclic_orbits": 32416,
+      "tasks": 2026,
+      "cycle_list_sha256": "e17ab861e78f4528f65f561885f13f0796d1c4cb854645fa5516587baee2a10b",
+      "task_list_sha256": "e5e463243273d5f98f34a2915a3b65b04106a17551a2fc4f552c87a2549fe0a7",
+      "independently_enumerated": true
+    }
+  },
+  "side": "Z"
+}

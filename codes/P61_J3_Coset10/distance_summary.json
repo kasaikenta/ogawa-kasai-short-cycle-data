@@ -1,0 +1,151 @@
+{
+  "instance": "two-branch_j3_l10_p61_1",
+  "matrix_sha256": "2f62cb1fd0f63532e62bb4c3e4b551a342d94d1c1c0c4ae51df64a4578c61e55",
+  "P": 61,
+  "n": 610,
+  "ranks": [
+    181,
+    181
+  ],
+  "k": 248,
+  "J": 3,
+  "L": 10,
+  "mu": 9,
+  "X_coefficients": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      5,
+      31
+    ]
+  ],
+  "Z_coefficients": [
+    [
+      11,
+      37
+    ],
+    [
+      17,
+      17
+    ],
+    [
+      43,
+      59
+    ]
+  ],
+  "column_orbit_sizes": [
+    5,
+    5
+  ],
+  "CSS": true,
+  "punctured": false,
+  "sectors": {
+    "X": {
+      "girth": 8,
+      "distance": 12,
+      "excluded_through_even": 10,
+      "cycle_classes": {
+        "4": {
+          "translation_orbits": 255,
+          "combined_orbits": 51,
+          "orbit_size_histogram": {
+            "5": 51
+          }
+        },
+        "5": {
+          "translation_orbits": 3060,
+          "combined_orbits": 612,
+          "orbit_size_histogram": {
+            "5": 612
+          }
+        }
+      },
+      "seed_search_states": 180539,
+      "root_certificate_states": 59104,
+      "verified_logical": {
+        "name": "search_X_w12.json",
+        "side": "X",
+        "weight": 12,
+        "syndrome_weight": 0,
+        "in_stabilizer_span": false,
+        "support": [
+          0,
+          7,
+          45,
+          77,
+          108,
+          158,
+          159,
+          364,
+          433,
+          458,
+          462,
+          600
+        ]
+      },
+      "physical_root_replay": {
+        "file": "physical_roots_X_w10.json",
+        "root_count": 610,
+        "states": 2453830,
+        "sha256": "fb7e20a0fe91a4aaccf28a0776c92672219b970693e38634700647ab30d6e5f1"
+      }
+    },
+    "Z": {
+      "girth": 8,
+      "distance": 12,
+      "excluded_through_even": 10,
+      "cycle_classes": {
+        "4": {
+          "translation_orbits": 255,
+          "combined_orbits": 51,
+          "orbit_size_histogram": {
+            "5": 51
+          }
+        },
+        "5": {
+          "translation_orbits": 3060,
+          "combined_orbits": 612,
+          "orbit_size_histogram": {
+            "5": 612
+          }
+        }
+      },
+      "seed_search_states": 181712,
+      "root_certificate_states": 58264,
+      "verified_logical": {
+        "name": "search_Z_w12.json",
+        "side": "Z",
+        "weight": 12,
+        "syndrome_weight": 0,
+        "in_stabilizer_span": false,
+        "support": [
+          1,
+          3,
+          21,
+          27,
+          67,
+          69,
+          235,
+          238,
+          454,
+          458,
+          544,
+          549
+        ]
+      },
+      "physical_root_replay": {
+        "file": "physical_roots_Z_w10.json",
+        "root_count": 610,
+        "states": 2039825,
+        "sha256": "3b48bb324650f144a35cb2dc69c93051e19d181e82c0e3d3d648a9eeef7186c7"
+      }
+    }
+  },
+  "distance": 12
+}

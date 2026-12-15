@@ -1,0 +1,26 @@
+{
+  "n": 9232,
+  "k": 4622,
+  "P": 577,
+  "J": 4,
+  "L": 16,
+  "ranks": [
+    2305,
+    2305
+  ],
+  "affine_generator": 27,
+  "x_coefficients": [
+    9,
+    112,
+    466,
+    569
+  ],
+  "z_coefficients": [
+    0,
+    1,
+    165,
+    413
+  ],
+  "verified_six_cycle_absent": true,
+  "duality_candidates": 0
+}

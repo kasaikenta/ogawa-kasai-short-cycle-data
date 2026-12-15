@@ -1,0 +1,41 @@
+{
+  "side": "X",
+  "max_weight": 22,
+  "effective_max_weight": 22,
+  "found": false,
+  "witness": null,
+  "per_class": [
+    {
+      "label": "C3",
+      "tasks": 0,
+      "tasks_returned": 0,
+      "stats": {
+        "states": 0
+      }
+    },
+    {
+      "label": "C4",
+      "tasks": 98,
+      "tasks_returned": 98,
+      "stats": {
+        "states": 90630719
+      }
+    },
+    {
+      "label": "C5",
+      "tasks": 2042,
+      "tasks_returned": 2042,
+      "stats": {
+        "states": 115783561
+      }
+    }
+  ],
+  "seed_search_complete": true,
+  "shard_complete": true,
+  "shard_count": 1,
+  "shard_index": 0,
+  "stats": {
+    "states": 206414280
+  },
+  "sector_distance_lower_bound": 24
+}
