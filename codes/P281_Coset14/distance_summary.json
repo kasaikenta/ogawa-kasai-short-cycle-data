@@ -1,0 +1,50 @@
+{
+  "n": 3934,
+  "k": 1692,
+  "P": 281,
+  "J": 4,
+  "L": 14,
+  "girth": 8,
+  "matrix_sha256": "ae4eb5057b520920fb07d3142faf0dfb29d73aefc8fb4e3d3506fdc548315a35",
+  "exact_distance": null,
+  "distance_lower_bound": 36,
+  "distance_upper_bound": 84,
+  "even": true,
+  "verified_XZ_swap": true,
+  "seed_classes_X_sector": {
+    "4": {
+      "cyclic_orbits": 1057,
+      "tasks": 151,
+      "cycle_list_sha256": "e48f218a1875959ed84977e1f26ebb7d7ba18b57bf2d8e8b5310e4d235bc8986",
+      "task_list_sha256": "f2ca218eeee9c1d1a657285173bd700e55f367a2198db442a9a86e82f009e216",
+      "independently_enumerated": true
+    },
+    "5": {
+      "cyclic_orbits": 32578,
+      "tasks": 4654,
+      "cycle_list_sha256": "5c34caca41f983707993b8ee632bb0aa7e0bd0de0b3d7642e985959ad911e892",
+      "task_list_sha256": "b4d059f01747f1c0675db8299eddc90fa3a019f19b75d740af8841c8c9dbba9c",
+      "independently_enumerated": true
+    },
+    "6": {
+      "cyclic_orbits": 1053332,
+      "tasks": 150476,
+      "cycle_list_sha256": "d6ffcc4b8fbcc981424be609fa2952d13247eef0c960bfd1263406c3b49b3c64",
+      "task_list_sha256": "45513fe820d3bdb38c73e6e6daad75b99d17e3799e79b9f795a3b8a85b305c34",
+      "independently_enumerated": true
+    }
+  },
+  "translation_orbits": 1086967,
+  "representatives": 155281,
+  "witness_pair": "pair_direct.json",
+  "exclusion": "w34/verified.json",
+  "complete_search_cutoffs": [
+    26,
+    28,
+    30,
+    32,
+    34
+  ],
+  "incomplete_cutoff": 36,
+  "weight_36_excluded": false
+}

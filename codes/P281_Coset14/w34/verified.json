@@ -1,0 +1,30 @@
+{
+  "n": 3934,
+  "k": 1692,
+  "sha256": "ae4eb5057b520920fb07d3142faf0dfb29d73aefc8fb4e3d3506fdc548315a35",
+  "weight": 34,
+  "seed_counts": [
+    151,
+    4654,
+    150476
+  ],
+  "split_depth": [
+    4,
+    3,
+    1
+  ],
+  "task_counts": [
+    5800816,
+    12770576,
+    2106664
+  ],
+  "completed": 20678056,
+  "missing": 0,
+  "completed_states": 95120215598548,
+  "zero_syndrome_leaves": 0,
+  "verified_swap": true,
+  "lower_bound": 36,
+  "no_witness_through": 35,
+  "inputs_sha256": "daf4aaf3b38adc49bd3b88c1ca1cc94562458e6feb4acadb8bb533e1413684ec",
+  "receipts_sha256": "7ec4aa408d5d5f979dee4462315a98280a7211437ed6b0e647f8318a33b279e4"
+}

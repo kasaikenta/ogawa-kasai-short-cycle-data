@@ -1,0 +1,17 @@
+{
+  "weight": 26,
+  "sha256": "ae4eb5057b520920fb07d3142faf0dfb29d73aefc8fb4e3d3506fdc548315a35",
+  "n": 3934,
+  "k": 1692,
+  "verified_swap": true,
+  "coverage": [
+    151,
+    4654,
+    150476
+  ],
+  "completed_states": 7840683076,
+  "receipts_sha256": "188d11d9f7cfd5d4ed827162146191f7df37bc28ff4d794f0586037c0745816e",
+  "cfg_sha256": "2ddac21a975c794d1c3e1447bf241ffaefbc751de7f91e81bab8f5b29dd8e26e",
+  "no_witness_through": 27,
+  "lower_bound": 28
+}
