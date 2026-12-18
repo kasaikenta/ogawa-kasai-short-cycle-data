@@ -1,0 +1,30 @@
+{
+  "matrix_sha256": "ba16ed73464ae98bfb4d9d0471ec8ad57c9a8c2b1341e429791eaa3c87224b5a",
+  "ranks": [
+    145,
+    145
+  ],
+  "lower": 18,
+  "upper": 18,
+  "even": true,
+  "verified_XZ_swap": true,
+  "side": "X",
+  "excluded_through": 16,
+  "seed_search_complete": true,
+  "states": 1570850730,
+  "classes": [
+    {
+      "label": "C3",
+      "tasks": 63,
+      "returned": 63,
+      "states": 638091068
+    },
+    {
+      "label": "C4",
+      "tasks": 2172,
+      "returned": 2172,
+      "states": 932759662
+    }
+  ],
+  "witness": "witness.json"
+}

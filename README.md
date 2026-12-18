@@ -1,19 +1,27 @@
-# Appendix data for Designing quantum LDPC codes from short-cycle distance certificates
+# Construction and distance data for quantum LDPC codes
 
-Tenka Ogawa and Kenta Kasai, 2026. This dataset contains the inputs and archived search records for the three code examples in Section 5. The labels A and B below identify the original appendix tables.
+Tenka Ogawa and Kenta Kasai (2026)
 
-| Paper table | Data | Contents |
-| --- | --- | --- |
-| A.1 | [Exponent matrix](codes/P577_A27/code.cpm) | Eight rows of 16 exponents for the unpunctured [[9232,4622,24]] code |
-| A.2 | [X support](codes/P577_A27/witness_X.json), [Z support](codes/P577_A27/witness_Z.json) | A weight-24 logical operator in each sector |
-| B.1 | [Exponent matrix](codes/P61_J3_Coset10/code.cpm) | Six rows of 10 exponents for the unpunctured [[610,248,12]] code |
-| B.2 | [Orbit and search counts](codes/P61_J3_Coset10/distance_summary.json), [X root search](codes/P61_J3_Coset10/physical_roots_X_w10.json), [Z root search](codes/P61_J3_Coset10/physical_roots_Z_w10.json) | Cycle representatives and visited states for both search methods at cutoff 10 |
-| B.3 | [X search witness](codes/P61_J3_Coset10/search_X_w12.json), [Z search witness](codes/P61_J3_Coset10/search_Z_w12.json) | A weight-12 logical operator in each sector |
-| Example 9 | [Matrix](codes/P281_Coset14/code.cpm), [orbit counts and bounds](codes/P281_Coset14/distance_summary.json), [weight-84 supports](codes/P281_Coset14/pair_direct.json), [search through 34](codes/P281_Coset14/w34/verified.json) | Unpunctured [[3934,1692]] code with 36 ≤ d ≤ 84 |
+[codes.csv](codes.csv) indexes 18 unpunctured matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Twelve distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. The two featured instances are listed first below.
+
+| Length | Dimension | Distance | Matrix | Evidence |
+| ---: | ---: | ---: | --- | --- |
+| 3,934 | 1,692 | 36–84 | [P = 281](codes/P281_Coset14/code.cpm) | [Seed counts](codes/P281_Coset14/distance_summary.json), [exclusion through 34](codes/P281_Coset14/w34/verified.json), [weight-84 supports](codes/P281_Coset14/pair_direct.json) |
+| 9,232 | 4,622 | 24 | [P = 577](codes/P577_A27/code.cpm) | [Search counts](codes/P577_A27/distance_summary.json), [X support](codes/P577_A27/witness_X.json), [Z support](codes/P577_A27/witness_Z.json) |
+
+## Reading the data
+
+In the index, P is the lift size, n the length, k the dimension, J the column weight per sector, L the check weight, and girth the Tanner girth per sector. The rate is rounded to two decimal places in percent. The margin is d_lower minus L. An empty d_upper indicates that this dataset gives no upper bound for the row. Paths are relative to the repository root.
 
 In each CPM file the second line gives the instance name, lift size P, block width L, and the X and Z block-row counts. The X rows precede the Z rows. An exponent e in block column c connects check phase r to the qubit with lift index u = (r − e) mod P. The support index is q = Lu + c, starting at zero. An X witness satisfies the Z checks and lies outside the X row space. The sectors interchange for a Z witness.
 
-For Appendix A, the [X ledger](codes/P577_A27/w22_X/ledger/summary.json) and [Z ledger](codes/P577_A27/w22_Z/ledger/summary.json) record completed exclusions through weight 22. The accompanying seed lists, configuration hashes and per-task records identify the searches. For Appendix B, each sector has 51 four-qubit and 612 five-qubit seed representatives. The independent physical-root searches each cover all 610 qubits. The kernel weights are even in both codes. Together with the witnesses, the exclusions give distance 24 in Appendix A and distance 12 in Appendix B.
+The entries in rows 1–10 and 12–16 each include an exponent matrix, an X/Z exchange in symmetries.json and a distance_summary.json with the completed seed searches by class. For each class Cj, j is the number of qubits on a simple cycle. The exchange transfers the X exclusion to Z. Row 14 has no witness. Each other row of this group includes one verified upper-bound support in witness.json. The summaries report counts from the original searches, not independently checkable proofs of every branch.
+
+In [row 11](codes/P61_J3_Coset10/distance_summary.json), each sector has 51 four-qubit and 612 five-qubit representatives. The separate [X](codes/P61_J3_Coset10/physical_roots_X_w10.json) and [Z](codes/P61_J3_Coset10/physical_roots_Z_w10.json) searches cover all 610 single-qubit starts. For row 18, the [X ledger](codes/P577_A27/w22_X/ledger/summary.json) and [Z ledger](codes/P577_A27/w22_Z/ledger/summary.json) report 206,414,280 and 279,467,688 visited states through weight 22. The 98 distinct X representatives of size four each count once.
+
+For [P = 139](codes/15_P139/construction.json) and [P = 281](codes/P281_Coset14/construction.json), multiply each coordinate of each point by mu^t modulo P for columns 2t and 2t+1, starting at t = 0. For [P = 181](codes/16_P181/construction.json), start at column 0. For each successive column in column_cycle, multiply entry i of the preceding column by 7, add offsets[i] modulo 181 and place it in row row_permutation[i].
+
+The [P = 89 benchmark](benchmark_P89.json) records an incomplete comparison run outside the 18 rows. It establishes no new bound.
 
 ## Search data for the length-3,934 code
 

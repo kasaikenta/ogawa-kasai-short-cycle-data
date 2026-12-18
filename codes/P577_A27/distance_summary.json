@@ -17,5 +17,26 @@
   "witnesses": {
     "X": "witness_X.json",
     "Z": "witness_Z.json"
-  }
+  },
+  "distance": 24,
+  "excluded_through": 22,
+  "sectors": {
+    "X": {
+      "states": 206414280,
+      "tasks": {
+        "C3": 0,
+        "C4": 98,
+        "C5": 2042
+      }
+    },
+    "Z": {
+      "states": 279467688,
+      "tasks": {
+        "C3": 0,
+        "C4": 110,
+        "C5": 2026
+      }
+    }
+  },
+  "duplicate_policy": "Matching duplicate X C4 records counted once per representative."
 }
