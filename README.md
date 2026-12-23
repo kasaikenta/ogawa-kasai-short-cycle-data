@@ -2,7 +2,11 @@
 
 Tenka Ogawa and Kenta Kasai (2026)
 
-[codes.csv](codes.csv) indexes 18 unpunctured matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Twelve distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. The two featured instances are listed first below.
+The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate 1/5, maximum check weight 10 and girth 6. Its [check matrices](codes/LP2310/Zfull.mat), [distance search](codes/LP2310/distance_summary.json) and [weight-36 Z witness](codes/LP2310/witness_Z.json) are indexed separately because its row and column weights vary.
+
+## CPM matrix pairs
+
+[codes.csv](codes.csv) indexes 18 unpunctured CPM matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Twelve distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. The two featured instances are listed first below.
 
 | Length | Dimension | Distance | Matrix | Evidence |
 | ---: | ---: | ---: | --- | --- |
