@@ -17,7 +17,7 @@ A single number denotes an exact distance. Intervals give verified lower and upp
 
 ## Finite checks and search comparison
 
-- [Offset test for row weight ten](checks/offsets) gives all 820 normalized arrays, the 120 permutation sums and instructions for recovering both tables by exact arithmetic.
+- [Proof of the distance bound for ten block columns](checks/offsets/proof.md) shows why the distance is at most ten for the specified pair-partition construction with four block rows per sector and no first-component 4-cycles. The [finite checks](checks/offsets) include 820 normalized arrays, 120 permutation sums and instructions for reproducing both tables.
 - [Comparison through weight 24](checks/search) gives the pruning criteria, stopping rules and counts for the CPM code and its affine extension.
 
 ## CPM matrix pairs
