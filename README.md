@@ -15,8 +15,9 @@ The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate
 
 A single number denotes an exact distance. Intervals give verified lower and upper bounds. The [length-584 base code and timing data](codes/APM2920/base584) accompany the affine construction. In the three PP examples, paper column e m + t corresponds to stored column 2t + e, with m half the block width. The LP directory documents its own indexing.
 
-## Finite checks and search comparison
+## Distance bounds, finite checks and search comparison
 
+- [Proofs of three distance upper bounds for APM–PP codes](checks/distance-bounds.md) cover replication of a base logical operator, the factorial bound without a maximal-rank assumption, and the coprime case.
 - [Proof of the distance bound for ten block columns](checks/offsets/proof.md) shows why the distance is at most ten for the specified pair-partition construction with four block rows per sector and no first-component 4-cycles. The [finite checks](checks/offsets) include 820 normalized arrays, 120 permutation sums and instructions for reproducing both tables.
 - [Comparison through weight 24](checks/search) gives the pruning criteria, stopping rules and counts for the CPM code and its affine extension.
 
