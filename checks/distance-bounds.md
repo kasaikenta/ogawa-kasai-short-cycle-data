@@ -6,7 +6,7 @@ For pair-partition codes built from affine permutation matrices (APM–PP codes)
 
 Let $H_X$ and $H_Z$ be the binary check matrices of a CSS code, with $J$ block rows each and $L=2m$ block columns. Every block is a permutation matrix. The X and Z checks commute. In the pair-partition construction [1, Definition 1 and Theorem 4], the relative maps from X to Z check indices agree in pairs of block columns for every X–Z block-row pair. This gives commutation both for the full code and for the first component alone.
 
-Let $p$ be an odd prime. For the affine extension take a distinct odd prime $q$ and label each qubit within a block by $(u,v)\in\mathbb F_p\times\mathbb F_q$. In block row $i$ of either matrix, block column $s=em+t$, with $e\in\{0,1\}$ and $0\le t<m$, sends a qubit index to a check index by
+Let $p$ be an odd prime. For the affine extension take a distinct odd prime $q$ and label each qubit within a block by $(u,v)\in\mathbb F_p\times\mathbb F_q$. In block row $i$ of either matrix, block column $s=em+t$, with $e\in\lbrace 0,1\rbrace$ and $0\le t\lt m$, sends a qubit index to a check index by
 
 $$
 (u,v)\longmapsto \bigl(u+\mu^t x_{i,e},\ g_i^t h_i^e(v)\bigr).
@@ -32,7 +32,7 @@ Let $\pi$ sum the $q$ bits above each base qubit over $\mathbb F_2$. Each full X
 
 ## 2. A factorial bound without a maximal-rank assumption
 
-**Claim.** If $L>2J$, then $d\le q(J+1)!$.
+**Claim.** If $L\gt 2J$, then $d\le q(J+1)!$.
 
 **Proof.** We first prove a bound of $(J+1)!$ for a commuting pair of $J$ by $L$ arrays of CPMs of any odd period $N$. The cofactor construction follows [1, Sec. V-B, Eq. (12) and Theorem 3], with the classical weight estimate in [2]. Theorem 3 of [1] assumes that both binary check matrices have maximal rank. To dispense with that assumption, we choose the size of the minor using the largest rank over the field factors.
 
@@ -40,21 +40,21 @@ Encode a binary block by a polynomial in $R=\mathbb F_2[X]/(X^N-1)$, with the bi
 
 As $N$ is odd, $X^N-1$ is square-free, so $R$ is a product of finite fields. Let $r$ be the maximum rank of $A$ over these fields. Fix a factor $K$ attaining $r$ and row and column sets $I,C$ of size $r$ for which $\Delta=\det A[I,C]$ is nonzero in $K$. All minors of order $r+1$ vanish in every factor and hence in $R$.
 
-For each column $j$ outside $C$, set $S=C\cup\{j\}$. Define $c^{(j)}$ to be zero outside $S$ and put
+For each column $j$ outside $C$, set $S=C\cup\lbrace j\rbrace$. Define $c^{(j)}$ to be zero outside $S$ and put
 
 $$
-c^{(j)}_s=\det A[I,S\setminus\{s\}]\qquad(s\in S).
+c^{(j)}_s=\det A[I,S\setminus\lbrace s\rbrace]\qquad(s\in S).
 $$
 
 The dot product with any row of $A$ is the determinant obtained by appending that row to the rows in $I$ and restricting to $S$. This is cofactor expansion in characteristic two. If the row is already in $I$, the determinant has a repeated row. Otherwise it is a minor of order $r+1$. In either case $Ac^{(j)}=0$.
 
-On the columns outside $C$, the vector $c^{(j)}$ has a single nonzero entry in $K$, namely $\Delta$ at $j$. The $L-r$ projected vectors are therefore independent over $K$. Since $L-r\ge L-J>J$, at least one lies outside the projected X row space. Its binary vector is a nontrivial X logical operator.
+On the columns outside $C$, the vector $c^{(j)}$ has a single nonzero entry in $K$, namely $\Delta$ at $j$. The $L-r$ projected vectors are therefore independent over $K$. Since $L-r\ge L-J\gt J$, at least one lies outside the projected X row space. Its binary vector is a nontrivial X logical operator.
 
 Every entry of $A$ is a monomial. Each determinant of order $r$ contributes at most $r!$ monomials, and at most $r+1$ coordinates contribute. Reduction modulo $X^N-1$ and binary cancellation can only decrease the count. The weight is at most $(r+1)!\le(J+1)!$. Apply this result with $N=p$ to the base code and then apply the first bound.
 
 ## 3. When the affine extension reduces to a circulant code
 
-**Claim.** If $L>2J$, $q>1$ and $\gcd(m,q-1)=1$, then $d\le(J+1)!$.
+**Claim.** If $L\gt 2J$, $q\gt 1$ and $\gcd(m,q-1)=1$, then $d\le(J+1)!$.
 
 **Proof.** Write $g_i(v)=a_i v+b_i$. The multiplier satisfies $a_i^m=1$, and its order divides $q-1$. Coprimality forces $a_i=1$, so each $g_i$ is a translation. The matching identity for $h_z h_i^{-1}$ now has multiplier one. Hence the multipliers of $h_z$ and $h_i$ agree for every X–Z pair. Write $h_i(v)=c v+d_i$ with the same nonzero $c$ in every row of both matrices.
 
