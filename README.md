@@ -15,6 +15,11 @@ The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate
 
 A single number denotes an exact distance. Intervals give verified lower and upper bounds. The [length-584 base code and timing data](codes/APM2920/base584) accompany the affine construction. In the three PP examples, paper column e m + t corresponds to stored column 2t + e, with m half the block width. The LP directory documents its own indexing.
 
+## Finite checks and search comparison
+
+- [Offset test for row weight ten](checks/offsets) gives all 820 normalized arrays, the 120 permutation sums and instructions for recovering both tables by exact arithmetic.
+- [Comparison through weight 24](checks/search) gives the pruning criteria, stopping rules and counts for the CPM code and its affine extension.
+
 ## CPM matrix pairs
 
 [codes.csv](codes.csv) indexes 19 unpunctured CPM matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Thirteen distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. Two entries from the original collection are listed below.
