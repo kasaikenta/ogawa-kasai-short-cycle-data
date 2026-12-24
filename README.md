@@ -4,9 +4,20 @@ Tenka Ogawa and Kenta Kasai (2026)
 
 The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate 1/5, maximum check weight 10 and girth 6. Its [check matrices](codes/LP2310/Zfull.mat), [distance search](codes/LP2310/distance_summary.json) and [weight-36 Z witness](codes/LP2310/witness_Z.json) are indexed separately because its row and column weights vary.
 
+## Codes with cyclic column symmetry
+
+| Code | Length | Dimension | Distance | Construction and checks | Search records and witnesses |
+| --- | ---: | ---: | ---: | --- | --- |
+| CPM–PP | 3,684 | 1,234 | 36 | [Matrices](codes/CPM3684) | [Coverage](codes/CPM3684/distance_summary.json), [X](codes/CPM3684/witness_X.json), [Z](codes/CPM3684/witness_Z.json) |
+| LP | 2,310 | 462 | 36 | [Matrices](codes/LP2310) | [Coverage](codes/LP2310/distance_summary.json), [Z](codes/LP2310/witness_Z.json) |
+| CPM–PP | 3,934 | 1,692 | 36–84 | [Matrix](codes/P281_Coset14/code.cpm) | [Coverage](codes/P281_Coset14/distance_summary.json), [X and Z](codes/P281_Coset14/pair_direct.json) |
+| APM–PP | 2,920 | 734 | 36–40 | [Matrices](codes/APM2920) | [Coverage](codes/APM2920/distance_summary.json), [X](codes/APM2920/witness_X.json), [Z](codes/APM2920/witness_Z.json) |
+
+A single number denotes an exact distance. Intervals give verified lower and upper bounds. The [length-584 base code and timing data](codes/APM2920/base584) accompany the affine construction. In the three PP examples, paper column e m + t corresponds to stored column 2t + e, with m half the block width. The LP directory documents its own indexing.
+
 ## CPM matrix pairs
 
-[codes.csv](codes.csv) indexes 18 unpunctured CPM matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Twelve distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. The two featured instances are listed first below.
+[codes.csv](codes.csv) indexes 19 unpunctured CPM matrix pairs. The verified distance lower bound exceeds the check weight for every pair. Thirteen distances are exact, five have distinct lower and upper bounds, and one has only a lower bound. Rows count matrix pairs without asserting inequivalence. Two entries from the original collection are listed below.
 
 | Length | Dimension | Distance | Matrix | Evidence |
 | ---: | ---: | ---: | --- | --- |
@@ -25,7 +36,7 @@ In [row 11](codes/P61_J3_Coset10/distance_summary.json), each sector has 51 four
 
 For [P = 139](codes/15_P139/construction.json) and [P = 281](codes/P281_Coset14/construction.json), multiply each coordinate of each point by mu^t modulo P for columns 2t and 2t+1, starting at t = 0. For [P = 181](codes/16_P181/construction.json), start at column 0. For each successive column in column_cycle, multiply entry i of the preceding column by 7, add offsets[i] modulo 181 and place it in row row_permutation[i].
 
-The [P = 89 benchmark](benchmark_P89.json) records an incomplete comparison run outside the 18 rows. It establishes no new bound.
+The [P = 89 benchmark](benchmark_P89.json) records an incomplete comparison run outside the 19 rows. It establishes no new bound.
 
 ## Search data for the length-3,934 code
 

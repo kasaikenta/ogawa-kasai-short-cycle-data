@@ -1,0 +1,76 @@
+{
+  "73_X_14": {
+    "wall_seconds": 0.025212707929313183,
+    "visited": 159097,
+    "witness": [],
+    "checked": 29,
+    "available": 29
+  },
+  "73_Z_14": {
+    "wall_seconds": 0.02620808407664299,
+    "visited": 160392,
+    "witness": [],
+    "checked": 29,
+    "available": 29
+  },
+  "365_X_14": {
+    "wall_seconds": 0.20461395906750113,
+    "visited": 49520,
+    "witness": [],
+    "checked": 33,
+    "available": 33
+  },
+  "365_Z_14": {
+    "wall_seconds": 0.025609459029510617,
+    "visited": 50146,
+    "witness": [],
+    "checked": 33,
+    "available": 33
+  },
+  "73_X_24": {
+    "wall_seconds": 0.09966412500943989,
+    "visited": 1422462,
+    "witness": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "553",
+      "312",
+      "313",
+      "69",
+      "315",
+      "10",
+      "438",
+      "404",
+      "408",
+      "377",
+      "424",
+      "115",
+      "76",
+      "75",
+      "68",
+      "376",
+      "482",
+      "204",
+      "483",
+      "208"
+    ],
+    "checked": 1,
+    "available": 61
+  },
+  "365_X_24": {
+    "wall_seconds": 62.959008916979656,
+    "visited": 897275032,
+    "witness": [],
+    "checked": 65,
+    "available": 65
+  },
+  "365_Z_24": {
+    "wall_seconds": 60.886818041908555,
+    "visited": 868558274,
+    "witness": [],
+    "checked": 65,
+    "available": 65
+  }
+}

@@ -17,3 +17,4 @@ id,P,n,k,rate_percent,J,L,girth,d_lower,d_upper,status,margin,matrix,evidence
 16,181,2172,730,33.61,4,12,8,24,24,exact,12,codes/16_P181/code.cpm,codes/16_P181/distance_summary.json
 17,281,3934,1692,43.01,4,14,8,36,84,interval,22,codes/P281_Coset14/code.cpm,codes/P281_Coset14/distance_summary.json
 18,577,9232,4622,50.06,4,16,8,24,24,exact,8,codes/P577_A27/code.cpm,codes/P577_A27/distance_summary.json
+19,307,3684,1234,33.50,4,12,8,36,36,exact,24,codes/CPM3684/code.cpm,codes/CPM3684/distance_summary.json
