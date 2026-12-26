@@ -11,6 +11,17 @@ This fixed CSS code has rate 1/5, maximum check weight 10 and Tanner girth 6 in 
 | Lower bound | [Search summary and starting qubits](distance_summary.json), [branch prefixes](frontier.csv.gz), [completion records](partitions.csv.gz), [subdivisions](children.csv.gz) |
 | Six-cycle counts | [X representatives](C3_X.csv), [Z representatives](C3_Z.csv) |
 
+## How the factor matrices were selected
+
+The period was fixed before choosing the group elements. At period 11 the group has order 462. In the coordinates below a group element is written as (x,c), with x = 6u + b. Its cyclic coordinates are (b,c). The following sampling rules describe the candidate pool, not a distribution on the accepted codes.
+
+1. For the two left blocks and the two right blocks, use 3, 3, 4 and 3 terms respectively. For a block of size k, draw k − 1 elements uniformly without replacement from the 461 nonidentity elements and add the identity. Reject a draw if two elements of the resulting block have the same (b,c). The joint run over several group orders used the Python random generator with seed 1026159. Starting that seed at order 462 alone does not reproduce the same draws.
+2. For each factor, form the ordered differences xy⁻¹ for distinct x,y from the same block. Require all these differences across the two blocks to be distinct. Require the second block to have binary rank 462. For the left factor also require exactly 12 ordered pairs of differences whose product is another difference in the set. Exclude previously used left tuples. The generator stored the right factor by inverting its sampled elements to implement right multiplication in the convention of [construction.json](construction.json).
+3. Build a pool of 70 right factors. For each accepted left factor, shuffle the pool and prefer matches that avoid four-cycles and then six-cycles, using conjugacy classes of products of group elements. In the resulting 125 pairs both check matrices had rank 924 and neither Tanner graph contained a four-cycle. The selected pair has girth six in both sectors.
+4. Screen the kernels of the factors for light nonzero vectors. Discard a pair only after checking that a resulting support has zero syndrome and lies outside the corresponding stabilizer row space. This eliminated 77 pairs with a nontrivial logical operator of weight at most 35. Of the 48 remaining pairs, we selected candidate 30266 with a [weight-36 Z logical operator](witness_Z.json). This gave an upper bound. Only the separate exhaustive search below established the matching lower bound for that pair.
+
+The [fixed factor entries](construction.json) suffice to reconstruct the selected code without replaying candidate generation. The screening result gives no distance lower bound for the other 47 pairs.
+
 ## Matrices and indices
 
 All indices start at zero. In the group of order 462, write an element as 66u + t with 0 ≤ u < 7 and 0 ≤ t < 66. Multiply (u,t) and (v,s) to obtain (u + 3^t v mod 7, t + s mod 66). The paper uses position x = 6u + (t mod 6) and shift c = 2t mod 11. Conversely, if x = 6u + b, then t = b + 6((c − 2b) mod 11). An increase of c by one adds 6 modulo 66 to t.
