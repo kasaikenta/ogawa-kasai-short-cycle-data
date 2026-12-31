@@ -2,6 +2,8 @@
 
 Tenka Ogawa and Kenta Kasai (2026)
 
+The [submitted manuscript of *From Distance Verification to Quantum LDPC Code Design*](https://kasai.ict.eng.isct.ac.jp/ogawa-kasai-design-en.pdf) describes five codes. This repository hosts the four codes in [arXiv:2612.42953v1](https://arxiv.org/abs/2612.42953v1). The verification records for the fifth code are in [sc-lp-distance-data](https://github.com/kasaikenta/sc-lp-distance-data/tree/00d9eec0ffcc94812b7130d27b880c462c194601).
+
 The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate 1/5, maximum check weight 10 and girth 6. Its [check matrices](codes/LP2310/Zfull.mat), [distance search](codes/LP2310/distance_summary.json) and [weight-36 Z witness](codes/LP2310/witness_Z.json) are indexed separately because its row and column weights vary.
 
 ## Codes with cyclic column symmetry
@@ -12,8 +14,15 @@ The [lifted product code](codes/LP2310) has parameters **[[2310,462,36]]**, rate
 | LP | 2,310 | 462 | 36 | [Matrices](codes/LP2310) | [Coverage](codes/LP2310/distance_summary.json), [Z](codes/LP2310/witness_Z.json) |
 | CPM–PP | 3,934 | 1,692 | 36–84 | [Matrix](codes/P281_Coset14/code.cpm) | [Coverage](codes/P281_Coset14/distance_summary.json), [X and Z](codes/P281_Coset14/pair_direct.json) |
 | APM–PP | 2,920 | 734 | 36–40 | [Matrices](codes/APM2920) | [Coverage](codes/APM2920/distance_summary.json), [X](codes/APM2920/witness_X.json), [Z](codes/APM2920/witness_Z.json) |
+| APM–PP | 3,880 | 974 | **40** | [Data](https://github.com/kasaikenta/sc-lp-distance-data/tree/00d9eec0ffcc94812b7130d27b880c462c194601), [rebuild the matrices](https://github.com/kasaikenta/sc-lp-distance-data/blob/dcecb53f72549654267c05445a13d5b0c408e178/check_inputs.py) | [Coverage and weight-40 X support](https://github.com/kasaikenta/sc-lp-distance-data/blob/dcecb53f72549654267c05445a13d5b0c408e178/EVIDENCE.md#apm-cutoff-38-and-the-tsubame-hit) |
 
-A single number denotes an exact distance. Intervals give verified lower and upper bounds. The [length-584 base code and timing data](codes/APM2920/base584) accompany the affine construction. In the three PP examples, paper column e m + t corresponds to stored column 2t + e, with m half the block width. The LP directory documents its own indexing.
+A single number denotes an exact distance. Intervals give verified lower and upper bounds. The [length-584 base code and timing data](codes/APM2920/base584) accompany the 2,920-qubit construction. In all four PP examples, block column `em + t` in the paper corresponds to column `2t + e` in the records, where `m` is half the number of block columns. The LP directory documents its own indexing.
+
+### How to check the 3,880-qubit code
+
+- **Construction.** Use Algorithm 4, Example 8 and Table III in the paper. Example 11 explains coefficient selection. For block column `l = t + 4e` in the paper, use `λ = 2t + e` in the records. Qubit `485l + x` becomes `485λ + x`, with zero-based indexing.
+- **Lower bound.** Rotation-invariant supports were used to screen candidates. Example 9 explains why ten single-qubit representatives per sector suffice for the unrestricted searches. The completed searches exclude nontrivial X and Z logical operators through weight 38. Even weight gives a lower bound of 40 in both sectors.
+- **Upper bounds.** The X and Z witnesses have weights 40 and 48. Hence **d = d_X = 40** and **40 ≤ d_Z ≤ 48**. Checking the witnesses alone establishes only the upper bounds.
 
 ## Distance bounds, finite checks and search comparison
 
